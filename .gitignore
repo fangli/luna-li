@@ -1,0 +1,9 @@
+# Hugo generated content
+/public/
+/resources/
+.hugo_build.lock
+
+# Operating System and Editor files
+.DS_Store
+Thumbs.db
+.vscode/
